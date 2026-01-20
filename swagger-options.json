@@ -1,0 +1,18 @@
+{
+    "definition": {
+        "openapi": "3.0.0",
+        "info": {
+            "title": "XeaProxy API",
+            "version": "1.0.0",
+            "description": "A proxy server that forwards requests to specific ROBLOX endpoints"
+        },
+        "servers": [
+            {
+                "url": "http://localhost:8000",
+                "description": "XeaProxy Local Server"
+            }
+        ],
+        "paths": {}
+    },
+    "apis": ["./api/**/*.js"]
+}

@@ -1,0 +1,1 @@
+Contains classes / objects encapsulating data and logic

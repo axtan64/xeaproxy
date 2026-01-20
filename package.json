@@ -1,0 +1,30 @@
+{
+  "name": "xeaproxy",
+  "version": "1.0.0",
+  "description": "A proxy that forwards requests to specific ROBLOX endpoints",
+  "keywords": [
+    "xea",
+    "proxy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "xeaproxy"
+  },
+  "license": "ISC",
+  "author": "axtan64",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
